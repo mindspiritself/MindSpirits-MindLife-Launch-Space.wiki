@@ -1,1 +1,1 @@
-Welcome to the MindSpirits-MindLife-Launch-Space wiki!
+Welcome to MindSpirits-MindLife-Launch-Space Wiki!
